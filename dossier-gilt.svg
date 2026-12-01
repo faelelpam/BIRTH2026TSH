@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" preserveAspectRatio="none">
+<defs><g id="sprig" fill="none" stroke="white" stroke-linecap="round">
+<path d="M13 110 Q14 67 25 48 Q33 31 48 27 Q70 22 90 12 M15 74 Q39 63 31 51 Q25 44 21 54 Q19 61 25 59 M24 42 Q14 20 26 18 Q37 16 31 26 Q27 30 25 25 M42 31 Q54 42 61 32 Q64 25 59 26 Q54 27 57 30 M16 16 Q51 11 72 15" stroke-width="1.5"/>
+<path fill="white" d="M17 81q0-13 8-16 0 11-8 16m3-17q-10-7-7-17 9 6 7 17m12-27q1-12 12-15-2 11-12 15m16-9q6-10 17-9-4 9-17 9m18-8q8 1 16-5-8-1-16 5"/>
+<path d="m33 36 6-8 8 2 3 7-7 7-9-2z m5-4 6 1 1 5-6 2-2-4 4-2" stroke-width="1.5"/></g></defs>
+<g fill="none" stroke="white"><rect x="7" y="7" width="286" height="406" rx="3"/><rect x="11" y="11" width="278" height="398" rx="3" stroke-width=".6"/><ellipse cx="150" cy="174" rx="105" ry="134" stroke-width="2"/><ellipse cx="150" cy="174" rx="110" ry="139" stroke-width=".8" stroke-dasharray="2 2"/></g>
+<use href="#sprig"/><use href="#sprig" transform="translate(300) scale(-1 1)"/><use href="#sprig" transform="translate(0 420) scale(1 -1)"/><use href="#sprig" transform="translate(300 420) scale(-1)"/></svg>
