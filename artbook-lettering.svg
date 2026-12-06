@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200">
   <title>倩影华章</title>
+  <view id="row" viewBox="0 211 440 102"/>
   <g fill="#29192c">
     <!-- 倩: a folding leaf grows from the upper end of 青. -->
-    <g transform="translate(3 2) skewX(-5)">
+    <g id="qian" transform="translate(3 2) skewX(-5)">
       <path d="M29 4 40 7Q27 30 5 43 19 27 29 4ZM18 35 28 25 26 90 17 95Z"/>
       <path d="M38 19 89 17 96 12 101 21 36 23ZM39 29 86 28 93 23 97 32 38 33ZM32 41 92 38 99 33 105 43 31 45Z"/>
       <path d="M60 8 68 7 67 41 59 42ZM62 12Q53 12 51 2 62 3 65 11ZM65 12Q67 0 84 0 77 11 65 12Z"/>
       <path fill-rule="evenodd" d="M39 48 47 50 86 48 92 44 98 50 95 86Q94 94 83 95L75 87 86 88 87 53 47 55 44 90 35 95ZM46 62 87 59 87 64 46 66ZM45 75 87 71 86 76 44 79Z"/>
     </g>
     <!-- 影: solar disc in 日, the three strokes trail like moving shadows. -->
-    <g transform="translate(111 3) skewX(-5)">
+    <g id="ying" transform="translate(111 3) skewX(-5)">
       <path fill-rule="evenodd" d="M13 5 21 8 57 6 64 2 70 8 66 35 12 38ZM22 13 21 31 58 29 60 11Z"/>
       <path d="M20 21 58 18 58 21 20 24ZM34 38 42 35 50 42 42 46ZM5 47 60 44 67 39 74 47 4 51Z"/>
       <path fill-rule="evenodd" d="M16 54 24 56 55 53 62 50 65 55 62 70 15 74ZM25 60 24 68 54 65 55 58Z"/>
@@ -18,7 +19,7 @@
       <circle cx="40" cy="20" r="6" fill="#ac3e41"/>
     </g>
     <!-- 华: the hooked stroke tapers into a leaf; 十 branches into frost. -->
-    <g transform="translate(3 102) skewX(-5)">
+    <g id="hua" transform="translate(3 102) skewX(-5)">
       <path d="M31 3 43 7Q31 24 6 37 23 20 31 3ZM21 31 31 24 30 56 20 61Z"/>
       <path d="M54 6 64 3 61 38Q61 43 68 42L86 40 95 24 96 43Q96 49 88 50L63 53Q49 54 50 42Z"/>
       <path d="M41 40Q61 27 70 21 73 9 96 8 91 23 75 24 61 35 41 40Z"/>
@@ -26,11 +27,15 @@
       <path d="m51 82-13-7-4-8 2 9-8-2 11 6 12 7Zm2-4 12-8 1-7 2 5 7-1-10 7-12 10Z"/>
     </g>
     <!-- 章: the dot is a four-point star; the final vertical tapers like its ray. -->
-    <g transform="translate(110 101) skewX(-5)">
+    <g id="zhang" transform="translate(110 101) skewX(-5)">
       <path d="m48 0 3 8 10 3-10 3-4 9-2-9-9-3 9-3Z"/>
       <path d="M13 23 85 19 93 14 98 23 12 27ZM26 28 36 28 41 39 33 40ZM70 25 80 24 66 39 60 39ZM5 42 91 37 98 31 105 41 4 46Z"/>
       <path fill-rule="evenodd" d="M20 49 29 51 76 48 83 44 88 50 84 72 18 76ZM29 55 27 71 76 67 78 52Z"/>
       <path d="M26 61 78 57 77 62 26 65ZM3 82 91 77 99 72 104 81 2 86ZM47 73 57 71 54 91 48 99Z"/>
     </g>
+    <use href="#qian" y="212"/>
+    <use href="#ying" y="212"/>
+    <use href="#hua" x="220" y="112"/>
+    <use href="#zhang" x="220" y="112"/>
   </g>
 </svg>
